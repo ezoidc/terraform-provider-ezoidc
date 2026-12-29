@@ -1,0 +1,8 @@
+terraform-provider-ezoidc
+*.test
+*.out
+.DS_Store
+.env
+local-test/.terraform/
+local-test/.terraform.lock.hcl
+local-test/terraform.tfstate*
